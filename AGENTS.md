@@ -10,6 +10,8 @@
 - Назначение: add-on для FRP.
 - Версия: 0.0.4
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `build.sh`.
+- Архитектуры: aarch64, amd64, armhf, armv7, i386.
+- init: false.
 - Порты/webui: нет (клиентский аддон).
 - Опции/схема: нет пользовательских опций в `config.yaml`.
 
@@ -19,6 +21,8 @@
 - Назначение: add-on для MiniDLNA.
 - Версия: 0.0.23
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `entrypoint.sh`.
+- Архитектуры: aarch64, amd64, armhf, armv7, i386.
+- init: false.
 - Порты/webui: нет отдельных портов в `config.yaml` (host_network: true).
 - Опции/схема: нет пользовательских опций в `config.yaml`.
 
@@ -28,6 +32,8 @@
 - Назначение: add-on для MinIO.
 - Версия: 0.0.1
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `entrypoint.sh`.
+- Архитектуры: aarch64, amd64.
+- init: false.
 - Порты/webui: `9000/tcp` — S3 API, `9001/tcp` — MinIO Console; webui `http://[HOST]:[PORT:9001]`.
 - Опции/схема: `root_user` (str), `root_password` (password).
 
@@ -37,6 +43,8 @@
 - Назначение: add-on для Transmission.
 - Версия: 0.0.8
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `entrypoint.sh`.
+- Архитектуры: aarch64, amd64, armhf, armv7, i386.
+- init: false.
 - Порты/webui: `9091/tcp` — веб-интерфейс Transmission.
 - Опции/схема: `proxy_enabled` (bool), `proxy_url` (str?), `no_proxy` (str?).
 
@@ -46,5 +54,7 @@
 - Назначение: add-on для WebDAV.
 - Версия: 0.0.11
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `default.conf`.
+- Архитектуры: aarch64, amd64, armhf, armv7, i386.
+- init: false.
 - Порты/webui: `80/tcp` — WebDAV.
 - Опции/схема: нет пользовательских опций в `config.yaml`.
