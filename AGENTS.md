@@ -2,7 +2,7 @@
 
 Репозиторий `ha-addons` содержит Home Assistant add-ons. Каждый каталог —
 отдельный add-on с `config.yaml`, `Dockerfile` и entrypoint-скриптом, если
-он нужен.
+он нужен. Порты и опции указаны по `config.yaml`; подробности схемы — там.
 
 ## frp
 
@@ -10,6 +10,8 @@
 - Назначение: add-on для FRP.
 - Версия: 0.0.4
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `build.sh`.
+- Порты/webui: нет (клиентский аддон).
+- Опции/схема: нет пользовательских опций в `config.yaml`.
 
 ## minidlna
 
@@ -17,6 +19,8 @@
 - Назначение: add-on для MiniDLNA.
 - Версия: 0.0.23
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `entrypoint.sh`.
+- Порты/webui: нет отдельных портов в `config.yaml` (host_network: true).
+- Опции/схема: нет пользовательских опций в `config.yaml`.
 
 ## minio
 
@@ -24,6 +28,8 @@
 - Назначение: add-on для MinIO.
 - Версия: 0.0.1
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `entrypoint.sh`.
+- Порты/webui: `9000/tcp` — S3 API, `9001/tcp` — MinIO Console; webui `http://[HOST]:[PORT:9001]`.
+- Опции/схема: `root_user` (str), `root_password` (password).
 
 ## transmission
 
@@ -31,6 +37,8 @@
 - Назначение: add-on для Transmission.
 - Версия: 0.0.8
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `entrypoint.sh`.
+- Порты/webui: `9091/tcp` — веб-интерфейс Transmission.
+- Опции/схема: `proxy_enabled` (bool), `proxy_url` (str?), `no_proxy` (str?).
 
 ## webdav
 
@@ -38,3 +46,5 @@
 - Назначение: add-on для WebDAV.
 - Версия: 0.0.11
 - Ключевые файлы: `config.yaml`, `Dockerfile`, `default.conf`.
+- Порты/webui: `80/tcp` — WebDAV.
+- Опции/схема: нет пользовательских опций в `config.yaml`.
